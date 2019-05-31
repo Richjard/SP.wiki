@@ -1,11 +1,11 @@
 SP SISTEMA PATRIMONIO
-### Propósito
+# Propósito
 El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software SP, la documentación esta realizada para ser leída por los desarrolladores del software SP y cualquiera que encuentre interés en esta herramienta. 
 
-### Alcance
+# Alcance
 El sistema producto de este desarrollo será llamado SP. SP es un sistema que pretende automatizar toda la gestión de bienes de cualquier institución privado o publica. El sistema se encargara gestionar todo lo que tenga que ver con registro de bienes, verificación de bienes, y todo lo que involucre el desarrollo del producto.
 
-### Definiciones, Acrónimos y Abreviaciones
+# Definiciones, Acrónimos y Abreviaciones
 **Usuario**: El usuario es empleado de la INSTITUCIÓN y tiene el rol de administrar los bienes
 
 **Administrador**: El administrador es un empleado de la INSTITUCIÓN y tiene un rol de administrador del sistema(Administar cuentas)
@@ -32,7 +32,7 @@ El sistema producto de este desarrollo será llamado SP. SP es un sistema que pr
 
 **Gestión o Gestionar**: En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
 
-### Referencias
+# Referencias
 <table>
 <thead>
 <tr>
