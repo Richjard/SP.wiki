@@ -1,21 +1,21 @@
 SP SISTEMA PATRIMONIO
 Richard Hirpanoca editado 31/05/2019 · 1 revisions
 ### Propósito
-El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software TANGERINE, la documentación esta realizada para ser leída por los desarrolladores del software TANGERINE y cualquiera que encuentre interés en esta herramienta. 
+El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software SP, la documentación esta realizada para ser leída por los desarrolladores del software SP y cualquiera que encuentre interés en esta herramienta. 
 
 ### Alcance
-El sistema producto de este desarrollo será llamado TANGERINE. Tangerine es un sistema que pretende automatizar toda la gestión de clientes de cualquier compañía de desarrollo de software personalizado. El sistema se encargara gestionar todo lo que tenga que ver con propuestas, proyectos, facturas, pagos, leads y todo lo que involucre el desarrollo del producto.
+El sistema producto de este desarrollo será llamado SP. SP es un sistema que pretende automatizar toda la gestión de bienes de cualquier institución privado o publica. El sistema se encargara gestionar todo lo que tenga que ver con registro de bienes, verificación de bienes, y todo lo que involucre el desarrollo del producto.
 
 ### Definiciones, Acrónimos y Abreviaciones
-Usuario: El usuario es empleado de TANGERINE y tiene cierto rol en la empresa de desarrollo
+Usuario: El usuario es empleado de la INSTITUCIÓN y tiene el rol de administrar los bienes
 
-Administrador: El administrador es un empleado de TANGERINE y tiene un rol de administrador del sistema
+Administrador: El administrador es un empleado de la INSTITUCIÓN y tiene un rol de administrador del sistema(Administar cuentas)
 
-Cliente: El cliente es una persona relacionada a una empresa
+Bien: El cliente es una persona relacionada a una empresa
 
-Empresa: Un ente jurídico al que se le asignan proyectos y se le factura
+INSTITUCIÓN : Un ente jurídico al que tiene bienes 
 
-Factura: Una impresión de la cantidad de dinero que debe pagar el cliente de cierta empresa dependiendo del avance del proyecto
+
 
 ERS (Especificación de Requisitos de Software): Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
 
@@ -37,5 +37,7 @@ Gestión o Gestionar: En este sistema específico se refiere a las operaciones C
 Título	Fuente	Fecha Publicación	Organización
 IEEE Recommended Practice for Software Requirements Specifications	IEEE-SA	25-Junio-1998	IEEE
 **TANGERINE PROYECTO DE DESARROLLO DE SOFTWARE 1516B-2		14-Abril-2016	CARLO MAGURNO
+
+
 ### Resumen
 El resto de la documentación en el wiki, incluye la descripción detallada del software, perspectiva del producto, funcionalidades de la herramienta, características del usuario, las restricciones, asunciones y dependencias. También la especificación de los requerimientos funcionales, requerimientos no funcionales, casos de uso y diagramas de casos de uso, organizados por módulos del sistema.
