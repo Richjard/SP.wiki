@@ -7,31 +7,31 @@ El propósito de este wiki es informar y documentar las funcionalidades, requisi
 El sistema producto de este desarrollo será llamado SP. SP es un sistema que pretende automatizar toda la gestión de bienes de cualquier institución privado o publica. El sistema se encargara gestionar todo lo que tenga que ver con registro de bienes, verificación de bienes, y todo lo que involucre el desarrollo del producto.
 
 ### Definiciones, Acrónimos y Abreviaciones
-Usuario: El usuario es empleado de la INSTITUCIÓN y tiene el rol de administrar los bienes
+**Usuario**: El usuario es empleado de la INSTITUCIÓN y tiene el rol de administrar los bienes
 
-Administrador: El administrador es un empleado de la INSTITUCIÓN y tiene un rol de administrador del sistema(Administar cuentas)
+**Administrador**: El administrador es un empleado de la INSTITUCIÓN y tiene un rol de administrador del sistema(Administar cuentas)
 
-Bien: El cliente es una persona relacionada a una empresa
+**Bien**: El cliente es una persona relacionada a una empresa
 
 **INSTITUCIÓN** : Un ente jurídico al que tiene bienes 
 
 
 
-ERS (Especificación de Requisitos de Software): Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
+**ERS** (Especificación de Requisitos de Software): Es un conjunto de recomendaciones para la especificación de los requerimiento o requisitos de software el cuál tiene como producto final la documentación de los acuerdos entre el cliente y el grupo de desarrollo para así cumplir con la totalidad de exigencias estipuladas.
 
-Proyecto: Es una planificación que consiste en un conjunto de actividades que se encuentran interrelacionadas y coordinadas.
+**Proyecto**: Es una planificación que consiste en un conjunto de actividades que se encuentran interrelacionadas y coordinadas.
 
-Minuta: Registro escrito que se realiza de información que es importante tener presente. Sea resultado de una reunión o un acuerdo.
+**Minuta**: Registro escrito que se realiza de información que es importante tener presente. Sea resultado de una reunión o un acuerdo.
 
-Caso de uso: Es una descripción de los pasos o las actividades que deberán realizarse para llevar a cabo algún proceso.
+**Caso de uso**: Es una descripción de los pasos o las actividades que deberán realizarse para llevar a cabo algún proceso.
 
-Requerimiento Funcional: Describen la interacción entre el sistema y su ambiente independientemente de su implementación.
+**Requerimiento Funcional**: Describen la interacción entre el sistema y su ambiente independientemente de su implementación.
 
-Requerimiento no Funcional: Describen aspectos del sistema que son visibles por el usuario que no incluyen una relación directa con el comportamiento funcional del sistema. Los requerimientos no funcionales incluyen restricciones como el tiempo de respuesta (desempeño), la precisión, recursos consumidos, seguridad, etc.
+**Requerimiento no Funcional**: Describen aspectos del sistema que son visibles por el usuario que no incluyen una relación directa con el comportamiento funcional del sistema. Los requerimientos no funcionales incluyen restricciones como el tiempo de respuesta (desempeño), la precisión, recursos consumidos, seguridad, etc.
 
-BD (Base de Datos): Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
+**BD (Base de Datos)**: Es un conjunto de datos relacionados entre sí y almacenados sistemáticamente para su posterior uso.
 
-Gestión o Gestionar: En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
+**Gestión o Gestionar**: En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
 
 ### Referencias
 Título	Fuente	Fecha Publicación	Organización
