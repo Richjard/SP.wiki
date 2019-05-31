@@ -3,7 +3,7 @@
 # Documento ERS
 * [Introducción](https://github.com/Richjard/SP/wiki/SP)
   * [Próposito](https://github.com/Richjard/SP/wiki/SP#prop%C3%B3sito)
-  * [Próposito](https://github.com/Richjard/SP/wiki/SP#alcance)
+  * [Alcance](https://github.com/Richjard/SP/wiki/SP#alcance)
 
 
 
