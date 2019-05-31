@@ -1,8 +1,8 @@
 ![my Company Logo Alt text](https://scontent.flim5-3.fna.fbcdn.net/v/t1.0-9/57467885_1290398314446385_2458625132055232512_o.png?_nc_cat=107&_nc_ht=scontent.flim5-3.fna&oh=e6f0efbe98bd3114ce38829cfd020f23&oe=5D97025D)
 # Índice
 # Documento ERS
-* [Introducción](https://github.com/Richjard/SP/wiki)
-* [Home](https://github.com/Richjard/SP/wiki/SP)
+* [Introducción](https://github.com/Richjard/SP/wiki/SP)
+* [Home](https://github.com/Richjard/SP/wiki/home)
   * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [Documento ERS](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
