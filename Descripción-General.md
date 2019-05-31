@@ -25,7 +25,7 @@ Las funcionalidades del software se listan a continuación:
 <td align="center">Técnico medio.
 </tr>
 <tr>
-<tth>Experiencia</th>
+<th>Experiencia</th>
 <td align="center">Manejo de aplicaciones weby productos
 informáticos
 </tr>
