@@ -1,4 +1,4 @@
-![my Company Logo Alt text](https://somepublicdomain.com/path/to/my/image.png)\n\n%s 
+*![my Company Logo Alt text](https://somepublicdomain.com/path/to/my/image.png)\n\n%s 
 * [Home](https://github.com/Richjard/SP/wiki)
   * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [Documento ERS](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
