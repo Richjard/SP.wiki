@@ -10,7 +10,7 @@
 </thead>
 <tbody>
 <tr>
-<td>25/05/2019</td>
+
 <td align="center">Richard Hirpanoca</td>
 <td align="center">Análisis, diseño e implementación del módulo de
 ingreso y gestión de registro de usuario.</td>
