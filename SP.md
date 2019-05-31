@@ -1,31 +1,4 @@
 SP SISTEMA PATRIMONIO
-Richard Hirpanoca editado 31/05/2019 · 1 revisions
-
-<table>
-<thead>
-<tr>
-<th>Título</th>
-<th align="center">Fuente</th>
-<th align="center">Fecha Publicación</th>
-<th align="center">Organización</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>IEEE Recommended Practice for Software Requirements Specifications</strong></td>
-<td align="center"><a href="https://www.google.com" rel="nofollow">IEEE-SA</a></td>
-<td align="center">25-Junio-1998</td>
-<td align="center">IEEE</td>
-</tr>
-<tr>
-<td>**TANGERINE PROYECTO DE DESARROLLO DE SOFTWARE 1516B-2</td>
-<td align="center"></td>
-<td align="center">14-Abril-2016</td>
-<td align="center">CARLO MAGURNO</td>
-</tr>
-</tbody>
-</table>
-
 ### Propósito
 El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software SP, la documentación esta realizada para ser leída por los desarrolladores del software SP y cualquiera que encuentre interés en esta herramienta. 
 
