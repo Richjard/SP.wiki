@@ -33,9 +33,9 @@ BD (Base de Datos): Es un conjunto de datos relacionados entre sí y almacenados
 
 Gestión o Gestionar: En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
 
-###Referencias
+### Referencias
 Título	Fuente	Fecha Publicación	Organización
 IEEE Recommended Practice for Software Requirements Specifications	IEEE-SA	25-Junio-1998	IEEE
 **TANGERINE PROYECTO DE DESARROLLO DE SOFTWARE 1516B-2		14-Abril-2016	CARLO MAGURNO
-###Resumen
+### Resumen
 El resto de la documentación en el wiki, incluye la descripción detallada del software, perspectiva del producto, funcionalidades de la herramienta, características del usuario, las restricciones, asunciones y dependencias. También la especificación de los requerimientos funcionales, requerimientos no funcionales, casos de uso y diagramas de casos de uso, organizados por módulos del sistema.
