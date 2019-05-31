@@ -13,7 +13,7 @@ Administrador: El administrador es un empleado de la INSTITUCIÓN y tiene un rol
 
 Bien: El cliente es una persona relacionada a una empresa
 
-INSTITUCIÓN : Un ente jurídico al que tiene bienes 
+**INSTITUCIÓN** : Un ente jurídico al que tiene bienes 
 
 
 
