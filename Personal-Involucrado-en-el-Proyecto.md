@@ -3,7 +3,6 @@
 <table>
 <thead>
 <tr>
-<th>Fecha</th>
 <th align="center">Equipo</th>
 <th align="center">Roles a Desempeñar</th>
 
