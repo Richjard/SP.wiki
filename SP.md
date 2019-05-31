@@ -1,12 +1,12 @@
-Tangerine
-DanielG5 edited this page on 22 May 2016 · 8 revisions
-###Propósito
+SP SISTEMA PATRIMONIO
+Richard Hirpanoca editado 31/05/2019 · 1 revisions
+### Propósito
 El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software TANGERINE, la documentación esta realizada para ser leída por los desarrolladores del software TANGERINE y cualquiera que encuentre interés en esta herramienta. 
 
-###Alcance
+### Alcance
 El sistema producto de este desarrollo será llamado TANGERINE. Tangerine es un sistema que pretende automatizar toda la gestión de clientes de cualquier compañía de desarrollo de software personalizado. El sistema se encargara gestionar todo lo que tenga que ver con propuestas, proyectos, facturas, pagos, leads y todo lo que involucre el desarrollo del producto.
 
-###Definiciones, Acrónimos y Abreviaciones
+### Definiciones, Acrónimos y Abreviaciones
 Usuario: El usuario es empleado de TANGERINE y tiene cierto rol en la empresa de desarrollo
 
 Administrador: El administrador es un empleado de TANGERINE y tiene un rol de administrador del sistema
