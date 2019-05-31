@@ -33,9 +33,30 @@ El sistema producto de este desarrollo será llamado SP. SP es un sistema que pr
 **Gestión o Gestionar**: En este sistema específico se refiere a las operaciones CRUD es decir Agregar, Consultar, Modificar, Eliminar y dependiendo del caso Activar e Inactivar.
 
 ### Referencias
-Título	Fuente	Fecha Publicación	Organización
-IEEE Recommended Practice for Software Requirements Specifications	IEEE-SA	25-Junio-1998	IEEE
-**TANGERINE PROYECTO DE DESARROLLO DE SOFTWARE 1516B-2		14-Abril-2016	CARLO MAGURNO
+<table>
+<thead>
+<tr>
+<th>Título</th>
+<th align="center">Fuente</th>
+<th align="center">Fecha Publicación</th>
+<th align="center">Organización</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IEEE Recommended Practice for Software Requirements Specifications</strong></td>
+<td align="center"><a href="http://www.math.uaa.alaska.edu/~afkjm/cs401/IEEE830.pdf" rel="nofollow">IEEE-SA</a></td>
+<td align="center">25-Junio-1998</td>
+<td align="center">IEEE</td>
+</tr>
+<tr>
+<td>**SISTEMA EN FOX gestion de bienes</td>
+<td align="center"></td>
+<td align="center">2016</td>
+<td align="center">FOX</td>
+</tr>
+</tbody>
+</table>
 
 
 ### Resumen
