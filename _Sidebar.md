@@ -3,6 +3,9 @@
 # Documento ERS
 * [Introducción](https://github.com/Richjard/SP/wiki/SP)
   * [Próposito](https://github.com/Richjard/SP/wiki/SP#prop%C3%B3sito)
+  * [Próposito](https://github.com/Richjard/SP/wiki/SP#alcance)
+
+
 
 * [Home](https://github.com/Richjard/SP/wiki/home)
   * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
