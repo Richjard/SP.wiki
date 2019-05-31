@@ -4,6 +4,10 @@
 * [Introducción](https://github.com/Richjard/SP/wiki/SP)
   * [Próposito](https://github.com/Richjard/SP/wiki/SP#prop%C3%B3sito)
   * [Alcance](https://github.com/Richjard/SP/wiki/SP#alcance)
+  * [Definiciones, Acrónimos y Abreviacio](https://github.com/Richjard/SP/wiki/SP#definiciones-acr%C3%B3nimos-y-abreviaciones)
+  * [Referencias](https://github.com/Richjard/SP/wiki/SP#referencias)
+  * [Resumen](https://github.com/Richjard/SP/wiki/SP#resumen)
+
 
 
 
