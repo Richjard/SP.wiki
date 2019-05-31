@@ -11,6 +11,15 @@
   * [Resumen](https://github.com/Richjard/SP/wiki/SP#resumen)
 
 
+* [Descripción](https://github.com/Richjard/SP/wiki/Descripci%C3%B3n-General)
+  * [Funciones del Producto](https://github.com/Richjard/SP/wiki/Descripci%C3%B3n-General#funciones-del-producto)
+  * [Características del Usuario](https://github.com/Richjard/SP/wiki/Descripci%C3%B3n-General#caracter%C3%ADsticas-del-usuario)
+  * [Restricciones](https://github.com/Richjard/SP/wiki/Descripci%C3%B3n-General#restricciones)
+  * [Asunciones y Dependencias](https://github.com/Richjard/SP/wiki/Descripci%C3%B3n-General#asunciones-y-dependencias)
+
+
+
+
 
 
 * [Home](https://github.com/Richjard/SP/wiki/home)
