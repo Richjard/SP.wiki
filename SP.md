@@ -1,6 +1,7 @@
 SP SISTEMA PATRIMONIO
 Richard Hirpanoca editado 31/05/2019 · 1 revisions
-[#resumen](https://github.com/Richjard/SP/wiki/SP/#resumen)
+
+### Propósito
 El propósito de este wiki es informar y documentar las funcionalidades, requisitos y requerimientos del software SP, la documentación esta realizada para ser leída por los desarrolladores del software SP y cualquiera que encuentre interés en esta herramienta. 
 
 ### Alcance
