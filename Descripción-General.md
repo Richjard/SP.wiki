@@ -17,21 +17,21 @@ Las funcionalidades del software se listan a continuación:
 <table>
 <tbody>
 <tr>
-<td>Tipo de usuario </td>
+<th>Tipo de usuario </th>
 <td align="center">Cliente Final</td>
 </tr>
 <tr>
-<td align="center">Nivel educativo</td>
+<th>Nivel educativo</Manejo en ambiente Android>
 <td align="center">Técnico medio.
 </tr>
 <tr>
-<td align="center">Experiencia</td>
+<tth>Experiencia</th>
 <td align="center">Manejo de aplicaciones weby productos
 informáticos
 </tr>
 <tr>
-<td align="center">Especialización
-técnica</td>
+<th>Especialización
+técnica</th>
 <td align="center">Manejo en ambiente web
 </tr>
 </tbody>
