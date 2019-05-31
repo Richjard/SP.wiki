@@ -59,5 +59,5 @@ El sistema producto de este desarrollo será llamado SP. SP es un sistema que pr
 </table>
 
 
-### Resumen
+# Resumen
 El resto de la documentación en el wiki, incluye la descripción detallada del software, perspectiva del producto, funcionalidades de la herramienta, características del usuario, las restricciones, asunciones y dependencias. También la especificación de los requerimientos funcionales, requerimientos no funcionales, casos de uso y diagramas de casos de uso, organizados por módulos del sistema.
