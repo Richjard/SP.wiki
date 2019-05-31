@@ -19,7 +19,7 @@ inicial del Documento ERS</td>
 <td>28/05/2019</td>
 <td align="center"></td>
 <td align="center">Se agregó un nuevo
-requerimiento no funcional y </td>
+requerimiento no funcional </td>
 <td align="center">Richard Hirpanoca</td>
 </tr>
 </tbody>
