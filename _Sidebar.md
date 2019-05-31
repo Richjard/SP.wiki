@@ -3,6 +3,8 @@
 # Documento ERS
 * [Historial de Cambios
 ](https://github.com/Richjard/SP/wiki/Historial-de-Cambios)
+* [Personal Involucrado en el Proyecto](https://github.com/Richjard/SP/wiki/Personal-Involucrado-en-el-Proyecto)
+
 * [Introducción](https://github.com/Richjard/SP/wiki/SP)
   * [Próposito](https://github.com/Richjard/SP/wiki/SP#prop%C3%B3sito)
   * [Alcance](https://github.com/Richjard/SP/wiki/SP#alcance)
