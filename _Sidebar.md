@@ -1,4 +1,4 @@
- * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+ * [Home](https://github.com/Richjard/SP/wiki)
   * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [Documento ERS](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
