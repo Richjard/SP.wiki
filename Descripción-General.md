@@ -26,7 +26,7 @@ Las funcionalidades del software se listan a continuación:
 </tr>
 <tr>
 <th>Experiencia</th>
-<td align="center">Manejo de aplicaciones weby productos
+<td align="center">Manejo de aplicaciones web y productos
 informáticos
 </tr>
 <tr>
