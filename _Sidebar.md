@@ -2,7 +2,7 @@
 # Índice
 # Documento ERS
 * [Introducción](https://github.com/Richjard/SP/wiki)
-* [Home](https://github.com/Richjard/SP/wiki)
+* [Home](https://github.com/Richjard/SP/wiki/SP)
   * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [Documento ERS](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
