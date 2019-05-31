@@ -1,4 +1,4 @@
-### ### ### # # # Funciones del Producto
+# # # Funciones del Producto
 Las funcionalidades del software se listan a continuación:
 
 * Gestionar el ingreso, seguridad y Dashboard inicial
