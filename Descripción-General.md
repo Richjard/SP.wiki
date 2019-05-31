@@ -14,7 +14,30 @@ Las funcionalidades del software se listan a continuación:
 # Características del Usuario
 
 
-El sistema será desarrollado para gestión los bienes de una institucion; deberán tener conocimientos básicos de manejo de sistemas en web, ofimática.
+<table>
+<tbody>
+<tr>
+<td>Tipo de usuario </td>
+<td align="center">Cliente Final</td>
+<td align="center">Elaboración de Propuesta
+</tr>
+<tr>
+<td align="center">Nivel educativo</td>
+<td align="center">Técnico medio.
+</tr>
+<tr>
+<td align="center">Experiencia</td>
+<td align="center">Manejo de aplicaciones weby productos
+informáticos
+</tr>
+<tr>
+<td align="center">Especialización
+técnica</td>
+<td align="center">Manejo en ambiente web
+</tr>
+</tbody>
+</table>
+
 
 # Restricciones
 El sistema debe funcionar en un entorno web.
