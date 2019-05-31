@@ -19,7 +19,6 @@ Las funcionalidades del software se listan a continuación:
 <tr>
 <td>Tipo de usuario </td>
 <td align="center">Cliente Final</td>
-<td align="center">Elaboración de Propuesta
 </tr>
 <tr>
 <td align="center">Nivel educativo</td>
