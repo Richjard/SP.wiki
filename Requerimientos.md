@@ -161,3 +161,83 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 </tr>
 </tbody>
 </table>
+
+# Requerimientos Funcionales
+A continuación se describen los Requerimientos No Funcionales del Proyecto SP.
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RNF_00_01</td>
+<td >El sistema garantizará la confiabilidad y el buen
+desempeño en el manejo de la concurrencia para
+todos los usuarios del sistema.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RNF_00_02</td>
+<td >El sistema requerirá de conexión a internet o red .</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RNF_00_03</td>
+<td >El sistema requerirá ser alojado en un servidor que
+cumpla con los requerimientos mínimos para su
+ejecución estable: Memoria RAM 2GB, Memoria
+Cache 128kb de nivel 1, Procesador Intel Core i3.
+.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RNF_00_04</td>
+<td >El sistema utilizará una base de datos MySQL. .</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
