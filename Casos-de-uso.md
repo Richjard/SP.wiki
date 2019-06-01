@@ -8,7 +8,7 @@ Este módulo se encargará del ingreso al sistema y seguridad por medio de un Lo
 Caso de Uso
 </th>
 <td>
-SP_CU_01_01 Inicio de sesión.
+SP_CU_01_01_01 Inicio de sesión.
 </td>
 </tr>
 <tr>
@@ -76,7 +76,7 @@ Extensiones
 Caso de Uso
 </th>
 <td>
-TGE_CU_1_3_2 Verificar Usuario.
+SP_CU_01_03_02 Verificar Usuario.
 </td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@ Extensiones
 Caso de Uso
 </th>
 <td>
-TGE_CU_1_4_4 Recuperación de Contraseña.
+SP_CU_01_04_04 Recuperación de Contraseña.
 </td>
 </tr>
 <tr>
@@ -224,7 +224,7 @@ Extensiones
 Caso de Uso
 </th>
 <td>
-TGE_CU_1_7_3 Gestionar aplicación.
+SP_CU_01_07_03 Gestionar aplicación.
 </td>
 </tr>
 <tr>
@@ -293,7 +293,7 @@ Extensiones
 Caso de Uso
 </th>
 <td>
-TGE_CU_1_2_4 Cierre de sesión
+SP_CU_01_02_04 Cierre de sesión
 </td>
 </tr>
 <tr>
