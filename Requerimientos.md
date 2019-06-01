@@ -20,6 +20,9 @@ El formato para la identificación de los requerimientos y casos de uso es el si
      * NM: Número de Módulo
      * NCU: Número Caso de Uso
 
+# Requerimientos Funcionales
+A continuación se describen los requerimientos Funcionales asociados al proyecto SP, divididos por Módulos de funcionalidades.
+
 
 
 
