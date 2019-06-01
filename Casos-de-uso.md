@@ -4,7 +4,7 @@ A continuación se describen los casos de uso asociados a los requerimientos fun
 Este módulo se encargará del ingreso al sistema y seguridad por medio de un Login para acceder al dashboard inicial y los distintos módulos.
 <table>
 <tbody><tr  style="color: #FF0000 !important;">
-<th>
+<th style="color: #FF0000 !important;">
 Caso de Uso
 </th>
 <td>
