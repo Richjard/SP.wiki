@@ -20,6 +20,7 @@
 
 * [Requerimientos](https://github.com/Richjard/SP/wiki/Descripci%C3%B3n-General)
   * [Especificación de Estándares](https://github.com/Richjard/SP/wiki/Requerimientos#especificaci%C3%B3n-de-est%C3%A1ndares)
+  * [Requerimientos Funcionales](https://github.com/Richjard/SP/wiki/Requerimientos#requerimientos-funcionales)
     * [Modulo 1](https://github.com/Richjard/SP/wiki/Requerimientos#modulo-1)
 
 
