@@ -36,19 +36,128 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 <tbody>
 <tr>
 <td>SP_RF_01_01</td>
-<td >El sistema deberá permitir el acceso al mismo mediante
-un inicio de sesión.</td>
+<td >El sistema deberá permitir el inicio de sesión, pidiendo a los usuarios un Username y una Contraseña.</td>
 <td >Alta</td>
 </tr>
+</tbody>
+</table>
+
+<table>
+<thead>
 <tr>
-<td>**SISTEMA EN FOX gestion de bienes</td>
-<td align="center"></td>
-<td align="center">2016</td>
-<td align="center">FOX</td>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_01_02</td>
+<td >El sistema deberá permitir el cierre de la sesión de un usuario.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_01_03</td>
+<td >El sistema debe proteger las contraseñas del usuario mediante una función de encriptamiento.</td>
+<td >Alta</td>
 </tr>
 </tbody>
 </table>
 
 
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_01_04</td>
+<td >El sistema debe permitir recuperar la contraseña del usuario.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
 
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_01_05</td>
+<td >El sistema solo permitirá una sola sesión activa por usuario al mismo tiempo.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
 
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_01_06</td>
+<td >Si la sesión de un usuario está abierta e inactiva durante determinado tiempo se cerrará la sesión automáticamente.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_01_07</td>
+<td >El dashboard inicial contará con un menú horizontal para acceder a todos los módulos del sistema.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_01_08</td>
+<td >El sistema debe validar el acceso a los distintos módulos en el menú vertical según la permisología de cada rol de usuario.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
