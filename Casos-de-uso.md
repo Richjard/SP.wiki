@@ -1,0 +1,359 @@
+A continuación se describen los casos de uso asociados a los requerimientos funcionales del proyecto Tangerine, divididos por Módulos.
+# Módulo 1
+## Módulo de ingreso, seguridad, Dashboard inicial
+Este módulo se encargará del ingreso al sistema y seguridad por medio de un Login para acceder al dashboard inicial y los distintos módulos.
+<table>
+<tbody><tr>
+<th>
+Caso de Uso
+</th>
+<td>
+TGE_CU_1_1_1 Inicio de sesión.
+</td>
+</tr>
+<tr>
+<th>
+Precondición
+</th>
+<td>
+<ul><li>Conexión de red.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Éxito
+</th>
+<td>
+Ingreso del usuario al sistema.
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Fallo
+</th>
+<td>
+Que el usuario no logre ingresar al sistema.
+</td>
+</tr>
+<tr>
+<th>
+Actor Primario
+</th>
+<td>
+<ul><li>Usuario.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Disparador
+</th>
+<td>
+Introduce su “Usuario” y “Password” y luego selecciona la opción “Aceptar”.
+</td>
+</tr>
+<tr><th colspan="2">
+Escenario Principal de Éxito
+</th></tr>
+<tr><td colspan="2">
+<ol>
+<li>El usuario introduce su Usuario y Password y luego selecciona la opción Aceptar.</li>
+<li>El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos. El CU termina.</li>
+</ol>
+</td></tr>
+<tr><th colspan="2">
+Extensiones
+</th></tr>
+<tr><td colspan="2">
+1-A. El Usuario o el Password introducido es incorrecto.
+<dl><dd>A1. El sistema muestra un mensaje informativo “Usuario o Contraseña Incorrecta”. El CU termina.</dd></dl>
+</td></tr>
+</tbody></table>
+
+
+<table>
+<tbody><tr>
+<th>
+Caso de Uso
+</th>
+<td>
+TGE_CU_1_3_2 Verificar Usuario.
+</td>
+</tr>
+<tr>
+<th>
+Precondición
+</th>
+<td>
+<ul><li>Obtención de “Usuario” y “Password” introducidos por el usuario.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Éxito
+</th>
+<td>
+Usuario verificado.
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Fallo
+</th>
+<td>
+El usuario no es verificado en el sistema.
+</td>
+</tr>
+<tr>
+<th>
+Actor Primario
+</th>
+<td>
+<ul><li>Sistema.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Disparador
+</th>
+<td>
+El sistema recibe el  “Usuario” y “Password” de un usuario determinado.
+</td>
+</tr>
+<tr><th colspan="2">
+Escenario Principal de Éxito
+</th></tr>
+<tr><td colspan="2">
+<ol>
+<li>El sistema recibe el Usuario y Password de un usuario del sistema.</li>
+<li>El sistema verifica que el usuario existe.</li>
+<li>El sistema verifica que el password corresponde al usuario.</li>
+</ol>
+</td></tr>
+<tr><th colspan="2">
+Extensiones
+</th></tr>
+<tr><td colspan="2">
+1-A. El Usuario no existe en el sistema o el Password recibido es incorrecto.
+<dl><dd>A1.  El sistema no autoriza el ingreso del usuario al sistema.</dd></dl>
+</td></tr>
+</tbody></table>
+
+<table>
+<tbody><tr>
+<th>
+Caso de Uso
+</th>
+<td>
+TGE_CU_1_4_4 Recuperación de Contraseña.
+</td>
+</tr>
+<tr>
+<th>
+Precondición
+</th>
+<td>
+<ul>
+<li>Conexión de Red.</li>
+<li>Usuario registrado en el sistema.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Éxito
+</th>
+<td>
+El usuario cambia su Password.
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Fallo
+</th>
+<td>
+El Password del usuario no logra modificarse.
+</td>
+</tr>
+<tr>
+<th>
+Actor Primario
+</th>
+<td>
+<ul><li>Usuario.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Disparador
+</th>
+<td>
+Introducir “Usuario” y seleccionar la opción “Recuperar contraseña”
+</td>
+</tr>
+<tr><th colspan="2">
+Escenario Principal de Éxito
+</th></tr>
+<tr><td colspan="2">
+<ol>
+<li>El usuario introduce su nombre de Usuario y selecciona la opción “Recuperar contraseña”.</li>
+<li>El sistema despliega un formulario donde debe introducir su “Correo” y un código de “Activación”.</li>
+<li>El usuario presiona la opción “Aceptar”.</li>
+<li>El sistema despliega un formulario donde debe introducir su nuevo “Password” y confirmarlo.</li>
+<li>El usuario introduce la nueva contraseña y selecciona la opción “Aceptar”</li>
+<li>El sistema despliega nuevamente la el formulario de “Inicio de Sesión”. El CU termina.</li>
+</ol>
+</td></tr>
+<tr><th colspan="2">
+Extensiones
+</th></tr>
+<tr><td colspan="2">
+1-A. El usuario no introduce su nombre de Usuario
+<dl><dd>A1.  El sistema muestra un mensaje informativo “Por favor introduzca su nombre de usuario para recuperar su contraseña”.</dd></dl>
+2-A. El nombre de usuario introducido no está registrado en la base de datos del sistema
+<dl><dd>A2.   El sistema muestra un mensaje informativo “El nombre de usuario introducido no se encuentra registrado en el sistema”.</dd></dl>
+3-A. El código de activación o el correo introducido no son los correctos.
+<dl><dd>A3.   El sistema muestra un mensaje informativo “Los datos introducidos son incorrectos”.</dd></dl>
+4-A. La confirmación del nuevo Password es distinto
+<dl><dd>A3.   El sistema muestra un mensaje informativo “Por favor introduzca nuevamente la contraseña”. El CU termina.</dd></dl>
+</td></tr>
+</tbody></table>
+
+<table>
+<tbody><tr>
+<th>
+Caso de Uso
+</th>
+<td>
+TGE_CU_1_7_3 Gestionar aplicación.
+</td>
+</tr>
+<tr>
+<th>
+Precondición
+</th>
+<td>
+<ul>
+<li>Conexión de Red</li>
+<li>Usuario verificado.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Éxito
+</th>
+<td>
+Acceso del usuario a los módulos correspondientes del sistema.
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Fallo
+</th>
+<td>
+El usuario no tiene accesos a los módulos del sistema.
+</td>
+</tr>
+<tr>
+<th>
+Actor Primario
+</th>
+<td>
+<ul><li>Sistema.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Disparador
+</th>
+<td>
+Verificación de usuario.
+</td>
+</tr>
+<tr><th colspan="2">
+Escenario Principal de Éxito
+</th></tr>
+<tr><td colspan="2">
+<ol>
+<li>El sistema verifica al usuario para que pueda ingresar al sistema.</li>
+<li>El sistema despliega el Dashboard inicial desde donde se accede a los distintos módulos del mismo.</li>
+</ol>
+</td></tr>
+<tr><th colspan="2">
+Extensiones
+</th></tr>
+<tr><td colspan="2">
+1-A. El Usuario no tiene acceso a los diferentes módulos del sistema.
+</td></tr>
+</tbody></table>
+
+<table>
+<tbody><tr>
+<th>
+Caso de Uso
+</th>
+<td>
+TGE_CU_1_2_4 Cierre de sesión
+</td>
+</tr>
+<tr>
+<th>
+Precondición
+</th>
+<td>
+<ul>
+<li>Conexión de Red</li>
+<li>Sesión del usuario iniciada.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Éxito
+</th>
+<td>
+Sesión de usuario cerrada.
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Fallo
+</th>
+<td>
+No se logró realizar el cierre de sesión.
+</td>
+</tr>
+<tr>
+<th>
+Actor Primario
+</th>
+<td>
+<ul><li>Usuario</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Disparador
+</th>
+<td>
+El usuario selecciona la opción “Cerrar Sesión”.
+</td>
+</tr>
+<tr><th colspan="2">
+Escenario Principal de Éxito
+</th></tr>
+<tr><td colspan="2">
+<ol>
+<li>El usuario selecciona la opción “Cerrar Sesión”.</li>
+<li>El sistema cierra la sesión del usuario..</li>
+<li>El sistema muestra un mensaje informativo “Sesión Cerrada”. El CU termina.</li>
+</ol>
+</td></tr>
+<tr><th colspan="2">
+Extensiones
+</th></tr>
+<tr><td colspan="2">
+No existen extensiones para este caso de uso.
+</td></tr>
+</tbody></table>
+
