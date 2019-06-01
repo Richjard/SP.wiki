@@ -23,6 +23,32 @@ El formato para la identificación de los requerimientos y casos de uso es el si
 # Requerimientos Funcionales
 A continuación se describen los requerimientos Funcionales asociados al proyecto SP, divididos por Módulos de funcionalidades.
 
+## Modulo 1
+### Módulo de ingreso, seguridad y Dashboard inicial
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_01_01</td>
+<td >El sistema deberá permitir el acceso al mismo mediante
+un inicio de sesión.</td>
+<td >Alta</td>
+</tr>
+<tr>
+<td>**SISTEMA EN FOX gestion de bienes</td>
+<td align="center"></td>
+<td align="center">2016</td>
+<td align="center">FOX</td>
+</tr>
+</tbody>
+</table>
+
 
 
 
