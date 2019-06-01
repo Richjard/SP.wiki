@@ -8,7 +8,7 @@ Este módulo se encargará del ingreso al sistema y seguridad por medio de un Lo
 Caso de Uso
 </th>
 <td>
-TGE_CU_1_1_1 Inicio de sesión.
+SP_CU_01_01 Inicio de sesión.
 </td>
 </tr>
 <tr>
