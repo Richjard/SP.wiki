@@ -12,7 +12,7 @@ El formato para la identificación de los requerimientos y casos de uso es el si
      * NR: Número de Requerimiento Funcional
 
   **Casos de Uso:**
-![Nomenclatura Casos de uso](https://scontent.flim5-4.fna.fbcdn.net/v/t1.0-9/61502886_259784931534097_8983039513945178112_o.png?_nc_cat=106&_nc_ht=scontent.flim5-4.fna&oh=354ea55af2a0e3f88fe6f515241a3357&oe=5D58F828)
+![Nomenclatura Casos de uso](https://scontent.flim5-3.fna.fbcdn.net/v/t1.0-9/61546650_259790578200199_6321764476106309632_o.png?_nc_cat=105&_nc_ht=scontent.flim5-3.fna&oh=e94c6f8e4ab6f758dfa8c24ca16ad3a7&oe=5D9B5843)
 
 **Nomenclaturas**
     
