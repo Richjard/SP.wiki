@@ -11,4 +11,15 @@ El formato para la identificación de los requerimientos y casos de uso es el si
      * NM: Número de Módulo
      * NR: Número de Requerimiento Funcional
 
+  **Casos de Uso:**
+![Nomenclatura Casos de uso](https://scontent.flim5-1.fna.fbcdn.net/v/t1.0-9/62001378_259746388204618_471870327186522112_o.png?_nc_cat=110&_nc_ht=scontent.flim5-1.fna&oh=9cbd0ea7ff41a29a8810a21264136184&oe=5D8E7D8B)
+
+**Nomenclaturas**
+
+     * CU: Caso de Uso
+     * NM: Número de Módulo
+     * NCU: Número Caso de Uso
+
+
+
 
