@@ -162,8 +162,8 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 </tbody>
 </table>
 
-# Requerimientos Funcionales
-A continuación se describen los Requerimientos No Funcionales del Proyecto SP.
+# Requerimientos No Funcionales
+A continuación se describen los Requerimientos generales No Funcionales del Proyecto SP.
 <table>
 <thead>
 <tr>
