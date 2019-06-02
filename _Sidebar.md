@@ -22,10 +22,14 @@
   * [Especificación de Estándares](https://github.com/Richjard/SP/wiki/Requerimientos#especificaci%C3%B3n-de-est%C3%A1ndares)
   * [Requerimientos Funcionales](https://github.com/Richjard/SP/wiki/Requerimientos#requerimientos-funcionales)
     * [Modulo 1](https://github.com/Richjard/SP/wiki/Requerimientos#modulo-1)
-
+ * [Requerimientos No Funcionales](https://github.com/Richjard/SP/wiki/Requerimientos#requerimientos-no-funcionales)
 
 * [Casos de uso](https://github.com/Richjard/SP/wiki/Casos-de-uso)
   * [Modulo 1](https://github.com/Richjard/SP/wiki/Casos-de-uso#m%C3%B3dulo-1)
+* [Diagramas de Casos de uso](https://github.com/Richjard/SP/wiki/Diagrama-de-Casos-de-uso)
+A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
+  * [Modulo 1](https://github.com/Richjard/SP/wiki/Diagrama-de-Casos-de-uso#modulo-1)
+   
 
 
 
