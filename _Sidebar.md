@@ -27,7 +27,6 @@
 * [Casos de uso](https://github.com/Richjard/SP/wiki/Casos-de-uso)
   * [Modulo 1](https://github.com/Richjard/SP/wiki/Casos-de-uso#m%C3%B3dulo-1)
 * [Diagramas de Casos de uso](https://github.com/Richjard/SP/wiki/Diagrama-de-Casos-de-uso)
-A continuación se muestran los diagramas de Caso de Uso divididos en Modulos
   * [Modulo 1](https://github.com/Richjard/SP/wiki/Diagrama-de-Casos-de-uso#modulo-1)
    
 
