@@ -194,7 +194,7 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 </thead>
 <tbody>
 <tr>
-<td>SP_RF_03_01</td>
+<td>SP_RF_03_02</td>
 <td >El sistema deberá permitir la la verificación existencial de bienes.</td>
 <td >Alta</td>
 </tr>
