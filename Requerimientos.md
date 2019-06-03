@@ -163,6 +163,47 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 </tbody>
 </table>
 
+
+## Modulo 3 
+
+### Módulo de Bienes
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_03_01</td>
+<td >El sistema deberá permitir la gestion de bienes.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_03_01</td>
+<td >El sistema deberá permitir la la verificación existencial de bienes.</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
 # Requerimientos No Funcionales
 A continuación se describen los Requerimientos generales No Funcionales del Proyecto SP.
 <table>
