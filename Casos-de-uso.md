@@ -357,3 +357,78 @@ No existen extensiones para este caso de uso.
 </td></tr>
 </tbody></table>
 
+
+
+# Módulo 3
+## Módulo de Bienes
+Este módulo se encargará  de gestionar lo referente a los bienes.
+<table>
+<tbody><tr  bgcolor="#FF0000">
+<th >
+Caso de Uso
+</th>
+<td>
+SP_CU_03_01_01 Agregar Bien
+</td>
+</tr>
+<tr>
+<th>
+Precondición
+</th>
+<td>
+
+<ul><li>Conexión de red.</li>
+<li>Inicio de sesión en el sistema.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Éxito
+</th>
+<td>
+Registro del bien en la base de datos.
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Fallo
+</th>
+<td>
+No se registra el bien.
+</td>
+</tr>
+<tr>
+<th>
+Actor Primario
+</th>
+<td>
+<ul><li>Usuario.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Disparador
+</th>
+<td>
+Seleccionar la modulo Bienes → Registro de bienes → Nuevo.
+</td>
+</tr>
+<tr><th colspan="2">
+Escenario Principal de Éxito
+</th></tr>
+<tr><td colspan="2">
+
+<ol>
+<li>El usuario selecciona la opción Bienes → Registro de bienes → Nuevo.</li>
+<li>El sistema despliega un formulario para el ingreso de datos de bien.</li>
+<li>El usuario ingresa exitosamente datos validos del bien a agregar.</li>
+<li>El sistema notifica que el registro fue exitoso</li></ol>
+</td></tr>
+<tr><th colspan="2">
+Extensiones
+</th></tr>
+<tr><td colspan="2">
+No existen extensiones para este caso de uso
+</td></tr>
+</tbody></table>
+
