@@ -255,10 +255,10 @@ El sistema deberá permitir al usuario registrar. Los datos a registrar concerni
 <td>SP_RF_03_03</td>
 <td >El sistema deberá permitir la verificación existencial de bienes segun lo siguiente.
 * Seleccionar la Ubicacion
-*  Mostar listado de bienes
-*  Buscar por codigo para verificar por bien
-*  Marcar verificado todo los bienes
-*  Quitar todas las verificaciones
+* Mostar listado de bienes
+* Buscar por codigo para verificar por bien
+* Marcar verificado todo los bienes
+* Quitar todas las verificaciones
 </td>
 <td >Alta</td>
 </tr>
