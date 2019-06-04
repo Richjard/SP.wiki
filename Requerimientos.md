@@ -167,6 +167,9 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 ## Modulo 3 
 
 ### Módulo de Bienes
+Módulo para la gestión de bienes.
+Este módulo se encargará de gestionar lo referente a los bienes.
+
 <table>
 <thead>
 <tr>
@@ -178,7 +181,7 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 <tbody>
 <tr>
 <td>SP_RF_03_01</td>
-<td >El sistema deberá permitir la gestion de bienes.</td>
+<td >El sistema deberá permitir agregar, modificar,eliminar, buscar, generar etiqueta(s) y generar un excel  de bienes.</td>
 <td >Alta</td>
 </tr>
 </tbody>
@@ -195,7 +198,44 @@ A continuación se describen los requerimientos Funcionales asociados al proyect
 <tbody>
 <tr>
 <td>SP_RF_03_02</td>
-<td >El sistema deberá permitir la la verificación existencial de bienes.</td>
+<td >
+
+
+El sistema deberá permitir al usuario registrar. Los datos a registrar concernientes a un bien serán los siguientes:
+* Tipo de bien
+* Codigo de bien(autogenerar)
+* cantidad
+* Descripcion
+* Cuenta contable asociada
+* Valor adquirido
+* valor neto
+* Estado(bueno, malo etc)
+* Orden de compra
+* fecha de orden de compra
+* forma de adquisicion
+* factura
+* pecosa
+* fecha de pecosa
+* guia de remision
+* Ubicacion(Local/area/oficina)
+* Empleado asignado
+* provedor /ruc/ asegudado?
+* datos tecnicos
+* * Detalle tecnico
+* * * Marca
+* * * Modelo
+* * * tipo
+* * * Color
+* * * Serie
+* * * Otros
+* * Detalle tecnico-Computo
+* * * Disco duro /marca / serie
+* * * Procesador /marca / serie
+* * * Memoria RAM /marca / serie
+* * * Tarjeta principal /marca / serie
+
+
+</td>
 <td >Alta</td>
 </tr>
 </tbody>
