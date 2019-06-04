@@ -256,11 +256,11 @@ El sistema deberá permitir al usuario registrar. Los datos a registrar concerni
 <td >
 El sistema deberá permitir la verificación existencial de bienes segun lo siguiente.
 
-1. Seleccionar la Ubicacion
-1. Mostar listado de bienes
-1. Buscar por codigo para verificar por bien
-1. Marcar verificado todo los bienes
-1. Quitar todas las verificaciones
+* Seleccionar la Ubicacion
+* Mostar listado de bienes
+* Buscar por codigo para verificar por bien
+* Marcar verificado todo los bienes
+* Quitar todas las verificaciones
 
 </td>
 <td >Alta</td>
