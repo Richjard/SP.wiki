@@ -432,3 +432,76 @@ No existen extensiones para este caso de uso
 </td></tr>
 </tbody></table>
 
+
+<table>
+<tbody><tr  bgcolor="#FF0000">
+<th >
+Caso de Uso
+</th>
+<td>
+SP_CU_03_03_07 Verificacion existencial del bien
+</td>
+</tr>
+<tr>
+<th>
+Precondición
+</th>
+<td>
+
+<ul><li>Conexión de red.</li>
+<li>Inicio de sesión en el sistema.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Éxito
+</th>
+<td>
+Registro existencial del  bien en la base de datos.
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Fallo
+</th>
+<td>
+No se registra la verificacion existencial del bien.
+</td>
+</tr>
+<tr>
+<th>
+Actor Primario
+</th>
+<td>
+<ul><li>Usuario.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Disparador
+</th>
+<td>
+Seleccionar la modulo Bienes → Verificación existencial de bienes
+</td>
+</tr>
+<tr><th colspan="2">
+Escenario Principal de Éxito
+</th></tr>
+<tr><td colspan="2">
+
+<ol>
+<li>El usuario selecciona la opción Bienes → Verificación existencial de bienes.</li>
+<li>El sistema pide que se escoja una ubicación.</li>
+<li>El sistema muestra bienes correspondiente ala ubicacion seleccionada.</li>
+<li>Puede marcarse todos los bienes para averificar .</li>
+<li>Puede quitarse todos las verificaciones de los bienes .</li>
+<li>El usuario ingresa un codigo de bien para verificar.</li>
+<li>El sistema verififica el bien(s)</li></ol>
+</td></tr>
+<tr><th colspan="2">
+Extensiones
+</th></tr>
+<tr><td colspan="2">
+No existen extensiones para este caso de uso
+</td></tr>
+</tbody></table>
