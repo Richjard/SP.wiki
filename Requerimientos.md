@@ -242,7 +242,28 @@ El sistema deberá permitir al usuario registrar. Los datos a registrar concerni
 </table>
 
 
-
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_03_03</td>
+<td >El sistema deberá permitir la verificación existencial de bienes segun lo siguiente.
+* Seleccionar la Ubicacion
+*  Mostar listado de bienes
+*  Buscar por codigo para verificar por bien
+*  Marcar verificado todo los bienes
+*  Quitar todas las verificaciones
+</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
 
 # Requerimientos No Funcionales
 A continuación se describen los Requerimientos generales No Funcionales del Proyecto SP.
