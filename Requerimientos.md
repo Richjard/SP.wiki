@@ -279,7 +279,7 @@ El sistema deberá permitir la verificación existencial de bienes según lo sig
 </thead>
 <tbody>
 <tr>
-<td>SP_RF_03_03</td>
+<td>SP_RF_03_04</td>
 <td >
 El sistema deberá permitir la verificación existencial mediante una aplicación móvil(android)  según lo siguiente.
 
