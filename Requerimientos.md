@@ -228,7 +228,7 @@ El sistema deberá permitir al usuario registrar. Los datos a registrar concerni
 * * * Color
 * * * Serie
 * * * Otros
-* * Detalle tecnico-Computo
+* * Detalle técnico-Computo
 * * * Disco duro /marca / serie
 * * * Procesador /marca / serie
 * * * Memoria RAM /marca / serie
@@ -254,19 +254,49 @@ El sistema deberá permitir al usuario registrar. Los datos a registrar concerni
 <tr>
 <td>SP_RF_03_03</td>
 <td >
-El sistema deberá permitir la verificación existencial de bienes segun lo siguiente.
+El sistema deberá permitir la verificación existencial de bienes según lo siguiente.
 
-* Seleccionar la Ubicacion
-* Mostar listado de bienes
-* Buscar por codigo para verificar por bien
-* Marcar verificado todo los bienes
-* Quitar todas las verificaciones
+* Seleccionar la Ubicación
+* Mostrar listado de bienes
+* Marcar verificado el bien(s) seleccionado
+* Quitar verificado el bien(s) seleccionado
 
 </td>
 <td >Alta</td>
 </tr>
 </tbody>
 </table>
+
+
+
+<table>
+<thead>
+<tr>
+<th>Identificador</th>
+<th align="center">Requerimiento</th>
+<th align="center">Prioridad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP_RF_03_03</td>
+<td >
+El sistema deberá permitir la verificación existencial mediante una aplicación móvil(android)  según lo siguiente.
+
+* Iniciar sesión
+* Seleccionar la Ubicación
+* Mostrar listado de bienes (con su estado si esta verificado)
+* Escanear el código de barra del bien
+* Marcar verificado
+* Actualizar la lista de bienes que se muestra (con su estado si esta verificado)
+
+</td>
+<td >Alta</td>
+</tr>
+</tbody>
+</table>
+
+
 
 # Requerimientos No Funcionales
 A continuación se describen los Requerimientos generales No Funcionales del Proyecto SP.
@@ -301,7 +331,7 @@ todos los usuarios del sistema.</td>
 <tbody>
 <tr>
 <td>SP_RNF_00_02</td>
-<td >El sistema requerirá de conexión a internet o red .</td>
+<td >El sistema requerirá de conexión a Internet o red .</td>
 <td >Alta</td>
 </tr>
 </tbody>
