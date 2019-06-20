@@ -575,7 +575,7 @@ Escenario Principal de Éxito
 <li>La aplicación  pide que se escoja una ubicación.</li>
 <li>La aplicación  muestra bienes correspondiente ala ubicación seleccionada.</li>
 <li>El usuario Escanea el código de barra del bien para verificar .</li>
-<li>La aplicación  verifica el bien(s)</li></ol>
+<li>La aplicación  verifica el bien(s)</li>
 <li>La aplicación  actualiza la lista de bienes</li></ol>
 </td></tr>
 <tr><th colspan="2">
@@ -584,7 +584,7 @@ Extensiones
 <tr><td colspan="2">
 1-A. El código de barra escaneado no exista en la ubicación .
 A1. El sistema muestra un mensaje informativo “El bien no pertenece a la ubicación, muestra la ubicación en la que se registro”.
-1-A. El código de barra escaneado no exista en el sistema.
-A1. El sistema muestra un mensaje informativo “El bien no existe”.
+* 1-A. El código de barra escaneado no exista en el sistema.
+* * A1. El sistema muestra un mensaje informativo “El bien no existe”.
 </td></tr>
 </tbody></table>
