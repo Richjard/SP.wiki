@@ -293,7 +293,7 @@ Extensiones
 Caso de Uso
 </th>
 <td>
-SP_CU_01_02_04 Cierre de sesión
+SP_CU_01_02_05 Cierre de sesión
 </td>
 </tr>
 <tr>
