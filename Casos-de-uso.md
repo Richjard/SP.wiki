@@ -293,7 +293,7 @@ Extensiones
 Caso de Uso
 </th>
 <td>
-SP_CU_01_02_05 Cierre de sesión
+SP_CU_01_02_04 Cierre de sesión
 </td>
 </tr>
 <tr>
@@ -433,6 +433,10 @@ No existen extensiones para este caso de uso
 </tbody></table>
 
 
+
+
+
+
 <table>
 <tbody><tr  bgcolor="#FF0000">
 <th >
@@ -492,16 +496,95 @@ Escenario Principal de Éxito
 <ol>
 <li>El usuario selecciona la opción Bienes → Verificación existencial de bienes.</li>
 <li>El sistema pide que se escoja una ubicación.</li>
-<li>El sistema muestra bienes correspondiente ala ubicacion seleccionada.</li>
-<li>Puede marcarse todos los bienes para averificar .</li>
-<li>Puede quitarse todos las verificaciones de los bienes .</li>
-<li>El usuario ingresa un codigo de bien para verificar.</li>
-<li>El sistema verififica el bien(s)</li></ol>
+<li>El sistema muestra bienes correspondiente ala ubicación seleccionada.</li>
+<li>Puede marcar el bien(s).</li>
+<li>Puede desmarcar el bien(s).</li>
+<li>El sistema verifica el bien(s)</li></ol>
 </td></tr>
 <tr><th colspan="2">
 Extensiones
 </th></tr>
 <tr><td colspan="2">
 No existen extensiones para este caso de uso
+</td></tr>
+</tbody></table>
+
+
+
+
+
+
+
+<table>
+<tbody><tr  bgcolor="#FF0000">
+<th >
+Caso de Uso
+</th>
+<td>
+SP_CU_03_04_08 Verificación existencial del bien mediante una aplicación(android)
+</td>
+</tr>
+<tr>
+<th>
+Precondición
+</th>
+<td>
+
+<ul><li>Conexión de red.</li>
+<li>Inicio de sesión en el sistema.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Éxito
+</th>
+<td>
+Registro existencial del  bien en la base de datos.
+</td>
+</tr>
+<tr>
+<th>
+Condición Final de Fallo
+</th>
+<td>
+No se registra la verificación existencial del bien.
+</td>
+</tr>
+<tr>
+<th>
+Actor Primario
+</th>
+<td>
+<ul><li>Usuario.</li></ul>
+</td>
+</tr>
+<tr>
+<th>
+Disparador
+</th>
+<td>
+Seleccionar Iniciar la aplicación → Se identifica 
+</td>
+</tr>
+<tr><th colspan="2">
+Escenario Principal de Éxito
+</th></tr>
+<tr><td colspan="2">
+
+<ol>
+<li>La aplicación  pide que se escoja una ubicación.</li>
+<li>La aplicación  muestra bienes correspondiente ala ubicación seleccionada.</li>
+<li>El usuario Escanea el código de barra del bien para verificar .</li>
+<li>La aplicación  verifica el bien(s)</li></ol>
+<li>La aplicación  actualiza la lista de bienes</li></ol>
+</td></tr>
+<tr><th colspan="2">
+Extensiones
+</th></tr>
+<tr><td colspan="2">
+1-A. El código de barra escaneado no exista en la ubicación .
+A1. El sistema muestra un mensaje informativo “El bien no pertenece a la ubicación, muestra la ubicación en la que se registro”.
+1-A. El código de barra escaneado no exista en el sistema.
+A1. El sistema muestra un mensaje informativo “El bien no existe”.
 </td></tr>
 </tbody></table>
