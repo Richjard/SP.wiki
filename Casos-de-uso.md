@@ -582,9 +582,13 @@ Escenario Principal de Éxito
 Extensiones
 </th></tr>
 <tr><td colspan="2">
-* 1-A. El código de barra escaneado no exista en la ubicación .
-* * A1. El sistema muestra un mensaje informativo “El bien no pertenece a la ubicación, muestra la ubicación en la que se registro”.
-* 1-A. El código de barra escaneado no exista en el sistema.
-* * A2. El sistema muestra un mensaje informativo “El bien no existe”.
+
+
+1-A. El código de barra escaneado no exista en la ubicación .
+<dl><dd>A1.  El sistema muestra un mensaje informativo “El bien no pertenece a la ubicación, muestra la ubicación en la que se registro”.</dd></dl>
+2-A. El código de barra escaneado no exista en el sistema.
+<dl><dd>A2.   El sistema muestra un mensaje informativo “El bien no existe”.</dd></dl>
+
+
 </td></tr>
 </tbody></table>
