@@ -563,7 +563,7 @@ Actor Primario
 Disparador
 </th>
 <td>
-Seleccionar Iniciar la aplicación → Se identifica 
+Iniciar la aplicación → Se identifica 
 </td>
 </tr>
 <tr><th colspan="2">
